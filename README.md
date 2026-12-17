@@ -686,7 +686,7 @@ transparent_proxy:
 
 [[Back]](#table-of-contents)
 
-<p align="center"><img alt="MrGopher" src="resources/mr_gopher_small.png"/>
+<p align="center"><img alt="MrGopher" src="resources/mr_gopher_small.png"/></p>
 
 `GoHPTS` proxy allows one to capture and monitor traffic that goes through the service. This procces is known as `traffic sniffing`, `packet sniffing` or just `sniffing`. In particular, proxy tries to identify whether it is a plain text (HTTP) or TLS traffic, and after identification is done, it parses request/response metadata and writes it to the file or console. In the case of `GoHTPS` proxy a parsed metadata looks like the following (TLS Handshake):
 

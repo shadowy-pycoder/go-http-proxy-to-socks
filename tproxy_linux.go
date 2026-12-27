@@ -559,10 +559,10 @@ iptables -t mangle -A GOHPTS_OUT -p tcp -m mark ! --mark 3 -j RETURN
 `, ts.p.allowedIPv4, ts.p.allowedIPv4)
 				ts.p.runRuleCmd(cmdInit3)
 			}
-			cmdInit4 := fmt.Sprint(`
+			cmdInit4 := `
 iptables -t mangle -A GOHPTS_OUT -p tcp -j MARK --set-mark 2
 iptables -t mangle -A OUTPUT -p tcp -j GOHPTS_OUT
-`)
+`
 			ts.p.runRuleCmd(cmdInit4)
 		}
 
@@ -624,10 +624,10 @@ ip6tables -t mangle -A GOHPTS_OUT -p tcp -m mark ! --mark 3 -j RETURN
 `, ts.p.allowedIPv6, ts.p.allowedIPv6)
 				ts.p.runRuleCmd(cmdInit22)
 			}
-			cmdInit23 := fmt.Sprint(`
+			cmdInit23 := `
 ip6tables -t mangle -A GOHPTS_OUT -p tcp -j MARK --set-mark 2
 ip6tables -t mangle -A OUTPUT -p tcp -j GOHPTS_OUT
-`)
+`
 			ts.p.runRuleCmd(cmdInit23)
 		}
 

@@ -1,10 +1,9 @@
 module github.com/shadowy-pycoder/go-http-proxy-to-socks
 
-go 1.27.1
+go 1.27.5
 
 require (
 	github.com/goccy/go-yaml v1.18.0
-	github.com/google/uuid v1.6.0
 	github.com/quic-go/quic-go v0.59.1
 	github.com/rs/zerolog v1.34.0
 	github.com/shadowy-pycoder/arpspoof v0.0.8

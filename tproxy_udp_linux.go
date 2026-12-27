@@ -1336,10 +1336,10 @@ iptables -t mangle -A GOHPTS_OUT_UDP -p udp -m mark ! --mark 3 -j RETURN
 `, tsu.p.allowedIPv4, tsu.p.allowedIPv4)
 				tsu.p.runRuleCmd(cmdInit3)
 			}
-			cmdInit4 := fmt.Sprint(`
+			cmdInit4 := `
 iptables -t mangle -A GOHPTS_OUT_UDP -p udp -j MARK --set-mark 2
 iptables -t mangle -A OUTPUT -p udp -j GOHPTS_OUT_UDP
-`)
+`
 			tsu.p.runRuleCmd(cmdInit4)
 		}
 
@@ -1399,10 +1399,10 @@ ip6tables -t mangle -A GOHPTS_OUT_UDP -p udp -m mark ! --mark 3 -j RETURN
 `, tsu.p.allowedIPv6, tsu.p.allowedIPv6)
 				tsu.p.runRuleCmd(cmdInit22)
 			}
-			cmdInit23 := fmt.Sprint(`
+			cmdInit23 := `
 ip6tables -t mangle -A GOHPTS_OUT_UDP -p udp -j MARK --set-mark 2
 ip6tables -t mangle -A OUTPUT -p udp -j GOHPTS_OUT_UDP
-`)
+`
 			tsu.p.runRuleCmd(cmdInit23)
 		}
 

@@ -10,8 +10,8 @@ import (
 	"regexp"
 	"strings"
 	"time"
+	"uuid"
 
-	"github.com/google/uuid"
 	"github.com/shadowy-pycoder/colors"
 	"github.com/shadowy-pycoder/mshark/layers"
 )
